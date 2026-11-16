@@ -79,6 +79,7 @@ Posts mix four kinds of checks:
 - The headline is the file's `title` if it has one, with the locked goal shown right under it. Without a title, the goal is the headline. The fulfillment is the body.
 - Why: a goal is a contract, written to be checked, so it reads like a spec. A title is written for strangers who land on the page.
 - Mobile: margin notes collapse into a block under the goal.
+- Every page ends with a small footer: a link to my GitHub profile and a link to this site's repository, so a reader can see who wrote the page and read the source of everything that built it.
 
 ## Topics beyond .intent
 Format and spec design, AI agents and workflows, software engineering, personal essays.

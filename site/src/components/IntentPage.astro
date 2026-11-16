@@ -14,6 +14,8 @@ const { page, title } = Astro.props;
 const { file } = page;
 const canonical = new URL(page.url, Astro.site);
 const beacon = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
+const GITHUB_PROFILE = "https://github.com/mohamadrezakoohkan";
+const GITHUB_REPO = `${GITHUB_PROFILE}/mohamadrezakoohkan.github.io`;
 const kindLabel = { test: "test", judge: "judge", review: "review", watch: "watch" };
 ---
 
@@ -136,5 +138,10 @@ const kindLabel = { test: "test", judge: "judge", review: "review", watch: "watc
         </details>
       </article>
     </main>
+
+    <footer class="site-footer">
+      <a href={GITHUB_PROFILE} rel="me">Mohamadreza on GitHub</a>
+      <a href={GITHUB_REPO}>source of this site</a>
+    </footer>
   </body>
 </html>
